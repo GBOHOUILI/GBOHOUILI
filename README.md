@@ -209,7 +209,7 @@ Building APIs in Python · REST APIs for web projects · Python OOP · Maintaina
 **Need a SaaS backend, an AI agent or an automation that saves hours every week?**
 
 [![Portfolio](https://img.shields.io/badge/Visit_my_portfolio-10B981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://gbohouili.github.io/my-portfolio/)
-[![Resume](https://img.shields.io/badge/View_my_resume-191D24?style=for-the-badge&logo=readdotcv&logoColor=10B981)](https://gbohouili.github.io/my-portfolio/#/cv)
+[![Resume](https://img.shields.io/badge/View_my_resume-191D24?style=for-the-badge&logo=readdotcv&logoColor=10B981)](https://gbohouili.github.io/my-portfolio/cv/)
 [![Email](https://img.shields.io/badge/eldomoreogbohouili@gmail.com-191D24?style=for-the-badge&logo=gmail&logoColor=10B981)](mailto:eldomoreogbohouili@gmail.com)
 
 <sub>🇫🇷 Développeur backend & IA basé au Bénin · NestJS · SaaS · Agents IA · Automatisation n8n · disponible en remote.</sub>
