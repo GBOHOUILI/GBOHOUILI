@@ -1,0 +1,48 @@
+name: Profile assets
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      # METRICS_TOKEN (classic PAT, read:user) makes private contributions count;
+      # falls back to the workflow token, which only sees public activity.
+      - name: Generate stats and project cards
+        run: node scripts/generate-cards.mjs dist
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+          GH_LOGIN: ${{ github.repository_owner }}
+
+      - name: Generate contribution snake
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-dark&color_snake=#10B981&color_dots=#191D24,#064E3B,#047857,#10B981,#34D399
+            dist/snake-light.svg?color_snake=#10B981&color_dots=#EBEDF0,#A7F3D0,#6EE7B7,#34D399,#10B981
+
+      # Assets live on a separate branch so daily regeneration never pollutes main's history.
+      - name: Publish to output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
