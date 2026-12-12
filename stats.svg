@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="GitHub activity of Eldo-Moréo GBOHOUILI">
+<title>GitHub activity of Eldo-Moréo GBOHOUILI</title>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .title { fill: #10B981; font-size: 18px; font-weight: 700; }
+  .label { fill: #8F96A3; font-size: 14px; }
+  .value { fill: #F2F2F2; font-size: 14px; font-weight: 700; }
+  .big { fill: #F2F2F2; font-size: 28px; font-weight: 800; }
+  .small { fill: #8F96A3; font-size: 12px; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  .grow { animation: grow 1.2s ease-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { from { stroke-dashoffset: var(--len); } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } .grow { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#34D399"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" rx="12" width="479" height="219" fill="#101318" stroke="#262B35"/>
+<text x="25" y="36" class="title">GitHub Activity</text>
+<g class="fade" style="animation-delay:150ms">
+  <circle cx="30" cy="65" r="3.5" fill="#10B981"/>
+  <text x="44" y="70" class="label">Total contributions</text>
+  <text x="310" y="70" class="value" text-anchor="end">1,696</text>
+</g>
+<g class="fade" style="animation-delay:270ms">
+  <circle cx="30" cy="89" r="3.5" fill="#10B981"/>
+  <text x="44" y="94" class="label">Contributions (last 12 months)</text>
+  <text x="310" y="94" class="value" text-anchor="end">1,536</text>
+</g>
+<g class="fade" style="animation-delay:390ms">
+  <circle cx="30" cy="113" r="3.5" fill="#10B981"/>
+  <text x="44" y="118" class="label">Pull requests</text>
+  <text x="310" y="118" class="value" text-anchor="end">117</text>
+</g>
+<g class="fade" style="animation-delay:510ms">
+  <circle cx="30" cy="137" r="3.5" fill="#10B981"/>
+  <text x="44" y="142" class="label">Public repositories</text>
+  <text x="310" y="142" class="value" text-anchor="end">31</text>
+</g>
+<g class="fade" style="animation-delay:630ms">
+  <circle cx="30" cy="161" r="3.5" fill="#10B981"/>
+  <text x="44" y="166" class="label">Stars earned</text>
+  <text x="310" y="166" class="value" text-anchor="end">12</text>
+</g>
+<g class="fade" style="animation-delay:750ms">
+  <circle cx="30" cy="185" r="3.5" fill="#10B981"/>
+  <text x="44" y="190" class="label">npm downloads · zero-to-one-ai</text>
+  <text x="310" y="190" class="value" text-anchor="end">973</text>
+</g>
+<circle cx="400" cy="112" r="48" fill="none" stroke="#262B35" stroke-width="7"/>
+<circle class="grow" style="--len:301.6" cx="400" cy="112" r="48" fill="none" stroke="url(#accent)" stroke-width="7" stroke-linecap="round"
+  stroke-dasharray="301.6" stroke-dashoffset="0.0" transform="rotate(-90 400 112)"/>
+<text x="400" y="118" class="big" text-anchor="middle">1,696</text>
+<text x="400" y="182" class="small" text-anchor="middle">contributions</text>
+</svg>
