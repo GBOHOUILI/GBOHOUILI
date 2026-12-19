@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Most used languages">
+<title>Most used languages</title>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .title { fill: #10B981; font-size: 18px; font-weight: 700; }
+  .label { fill: #8F96A3; font-size: 14px; }
+  .value { fill: #F2F2F2; font-size: 14px; font-weight: 700; }
+  .big { fill: #F2F2F2; font-size: 28px; font-weight: 800; }
+  .small { fill: #8F96A3; font-size: 12px; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  .grow { animation: grow 1.2s ease-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { from { stroke-dashoffset: var(--len); } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } .grow { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#34D399"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" rx="12" width="479" height="219" fill="#101318" stroke="#262B35"/>
+<text x="25" y="36" class="title">Most Used Languages</text>
+<clipPath id="bar"><rect x="25" y="56" width="430" height="10" rx="5"/></clipPath>
+<g clip-path="url(#bar)"><rect x="25.0" y="56" width="306.0" height="10" fill="#3178c6"/><rect x="331.0" y="56" width="78.6" height="10" fill="#f1e05a"/><rect x="409.6" y="56" width="35.7" height="10" fill="#4F5D95"/><rect x="445.2" y="56" width="4.4" height="10" fill="#f7523f"/><rect x="449.6" y="56" width="2.5" height="10" fill="#3572A5"/></g>
+<g class="fade" style="animation-delay:150ms">
+  <circle cx="30" cy="95" r="5" fill="#3178c6"/>
+  <text x="43" y="100" class="label" style="fill:#F2F2F2">TypeScript</text>
+  <text x="225" y="100" class="small" text-anchor="end">71.2%</text>
+</g>
+<g class="fade" style="animation-delay:250ms">
+  <circle cx="250" cy="95" r="5" fill="#f1e05a"/>
+  <text x="263" y="100" class="label" style="fill:#F2F2F2">JavaScript</text>
+  <text x="445" y="100" class="small" text-anchor="end">18.3%</text>
+</g>
+<g class="fade" style="animation-delay:350ms">
+  <circle cx="30" cy="123" r="5" fill="#4F5D95"/>
+  <text x="43" y="128" class="label" style="fill:#F2F2F2">PHP</text>
+  <text x="225" y="128" class="small" text-anchor="end">8.3%</text>
+</g>
+<g class="fade" style="animation-delay:450ms">
+  <circle cx="250" cy="123" r="5" fill="#f7523f"/>
+  <text x="263" y="128" class="label" style="fill:#F2F2F2">Blade</text>
+  <text x="445" y="128" class="small" text-anchor="end">1.0%</text>
+</g>
+<g class="fade" style="animation-delay:550ms">
+  <circle cx="30" cy="151" r="5" fill="#3572A5"/>
+  <text x="43" y="156" class="label" style="fill:#F2F2F2">Python</text>
+  <text x="225" y="156" class="small" text-anchor="end">0.6%</text>
+</g>
+</svg>
