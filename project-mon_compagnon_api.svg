@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="180" viewBox="0 0 480 180" role="img" aria-label="Mon Compagnon API">
+<title>Mon Compagnon API</title>
+<style>
+  text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+  .title { fill: #10B981; font-size: 18px; font-weight: 700; }
+  .label { fill: #8F96A3; font-size: 14px; }
+  .value { fill: #F2F2F2; font-size: 14px; font-weight: 700; }
+  .big { fill: #F2F2F2; font-size: 28px; font-weight: 800; }
+  .small { fill: #8F96A3; font-size: 12px; }
+  .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+  .grow { animation: grow 1.2s ease-out forwards; }
+  @keyframes fade { to { opacity: 1; } }
+  @keyframes grow { from { stroke-dashoffset: var(--len); } }
+  @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } .grow { animation: none; } }
+</style>
+<defs>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#10B981"/><stop offset="100%" stop-color="#34D399"/>
+  </linearGradient>
+</defs>
+<rect x="0.5" y="0.5" rx="12" width="479" height="179" fill="#101318" stroke="#262B35"/>
+<path d="M25 24h10l3 4h12v12H25z" fill="none" stroke="#10B981" stroke-width="1.6" stroke-linejoin="round"/>
+<text x="58" y="38" class="title" style="fill:#F2F2F2">Mon Compagnon API</text>
+<g class="fade" style="animation-delay:200ms">
+  <text x="455" y="36" class="small" text-anchor="end">★ 0</text>
+  <text x="418" y="36" class="small" text-anchor="end">TypeScript</text><circle cx="343" cy="31" r="5" fill="#3178c6"/>
+</g>
+<g class="fade" style="animation-delay:100ms"><text x="25" y="70" class="label" style="font-size:13px">Production-grade API for a senior-care marketplace in Benin:</text>
+<text x="25" y="89" class="label" style="font-size:13px">ES256 JWT, argon2, encryption keys, rate limiting, S3 storage</text>
+<text x="25" y="108" class="label" style="font-size:13px">and OpenAPI docs.</text></g>
+<g class="fade" style="animation-delay:350ms"><rect x="25" y="140" width="58.8" height="22" rx="11" fill="#191D24" stroke="#10B981" stroke-opacity=".45"/>
+<text x="54.4" y="155" text-anchor="middle" style="fill:#34D399;font-size:12px;font-weight:600">NestJS</text>
+<rect x="91.8" y="140" width="58.8" height="22" rx="11" fill="#191D24" stroke="#10B981" stroke-opacity=".45"/>
+<text x="121.19999999999999" y="155" text-anchor="middle" style="fill:#34D399;font-size:12px;font-weight:600">Prisma</text>
+<rect x="158.6" y="140" width="86" height="22" rx="11" fill="#191D24" stroke="#10B981" stroke-opacity=".45"/>
+<text x="201.6" y="155" text-anchor="middle" style="fill:#34D399;font-size:12px;font-weight:600">PostgreSQL</text>
+<rect x="252.6" y="140" width="58.8" height="22" rx="11" fill="#191D24" stroke="#10B981" stroke-opacity=".45"/>
+<text x="282" y="155" text-anchor="middle" style="fill:#34D399;font-size:12px;font-weight:600">Docker</text></g>
+</svg>
